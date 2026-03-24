@@ -1,7 +1,7 @@
 # Mulhem – Arabic Sentiment Analysis Platform
 **Samsung Innovation Campus × Misk Foundation**
 
-**Role:** Team Member | **Outcome:** 3rd Place Overall
+**Role:** Software Engineer | **Outcome:** 3rd Place
 
 **Project Link:** https://mulhem.co/
 
